@@ -1,5 +1,3 @@
-import os
-import uuid
 from pathlib import Path
 from database import service_client
 

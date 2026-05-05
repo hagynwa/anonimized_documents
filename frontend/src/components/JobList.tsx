@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { deleteJob, getDownloadUrl, type Job } from "../lib/api";
 
 interface JobListProps {
